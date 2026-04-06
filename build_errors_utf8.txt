@@ -1,0 +1,15 @@
+﻿Analyzing goalpulse...                                          
+
+   info - Angle brackets will be interpreted as HTML - lib\data\models\goal_model.dart:71:38 - unintended_html_in_doc_comment
+warning - Unused import: '../../data/models/goal_model.dart' - lib\presentation\calendar_screen\calendar_screen.dart:5:8 - unused_import
+  error - The named parameter 'onEditGoal' isn't defined - lib\presentation\calendar_screen\calendar_screen.dart:318:19 - undefined_named_parameter
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\presentation\calendar_screen\widgets\time_slot_list_widget.dart:3:8 - unnecessary_import
+warning - Unused import: '../../../data/models/database_helper.dart' - lib\presentation\calendar_screen\widgets\time_slot_list_widget.dart:4:8 - unused_import
+warning - Unused import: '../../data/models/goal_model.dart' - lib\presentation\dashboard_screen\dashboard_screen.dart:15:8 - unused_import
+warning - The value of the local variable 'inProgress' isn't used - lib\presentation\dashboard_screen\widgets\dashboard_completion_ring_widget.dart:50:11 - unused_local_variable
+warning - Dead code - lib\presentation\task_management_screen\task_management_screen.dart:219:54 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\presentation\task_management_screen\task_management_screen.dart:219:57 - dead_null_aware_expression
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:3:8 - unnecessary_import
+warning - Dead code - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:389:53 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:389:56 - dead_null_aware_expression
+

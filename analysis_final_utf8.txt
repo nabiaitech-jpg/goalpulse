@@ -1,0 +1,30 @@
+﻿Resolving dependencies...
+Downloading packages...
+  connectivity_plus 6.1.5 (7.1.0 available)
+  fl_chart 0.65.0 (1.2.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_local_notifications 17.2.4 (21.0.0 available)
+  flutter_local_notifications_linux 4.0.1 (8.0.0 available)
+  flutter_local_notifications_platform_interface 7.2.0 (11.0.0 available)
+  fluttertoast 8.2.14 (9.0.0 available)
+  google_fonts 6.3.3 (8.0.2 available)
+  lints 5.1.1 (6.1.0 available)
+  meta 1.17.0 (1.18.2 available)
+  sizer 2.0.15 (3.1.3 available)
+  test_api 0.7.10 (0.7.11 available)
+  timezone 0.9.4 (0.11.0 available)
+  vector_math 2.2.0 (2.3.0 available)
+Got dependencies!
+14 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing goalpulse...                                          
+
+   info - Angle brackets will be interpreted as HTML - lib\data\models\goal_model.dart:71:38 - unintended_html_in_doc_comment
+warning - The declaration '_onToggleGoal' isn't referenced - lib\presentation\calendar_screen\calendar_screen.dart:151:16 - unused_element
+warning - The declaration '_onDeleteGoal' isn't referenced - lib\presentation\calendar_screen\calendar_screen.dart:167:16 - unused_element
+warning - Dead code - lib\presentation\task_management_screen\task_management_screen.dart:263:54 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\presentation\task_management_screen\task_management_screen.dart:263:57 - dead_null_aware_expression
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:3:8 - unnecessary_import
+warning - Dead code - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:389:53 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:389:56 - dead_null_aware_expression
+

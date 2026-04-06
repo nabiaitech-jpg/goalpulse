@@ -1,0 +1,11 @@
+Analyzing goalpulse...                                          
+
+   info - Angle brackets will be interpreted as HTML - lib\data\models\goal_model.dart:71:38 - unintended_html_in_doc_comment
+warning - The declaration '_onToggleGoal' isn't referenced - lib\presentation\calendar_screen\calendar_screen.dart:136:16 - unused_element
+warning - The declaration '_onDeleteGoal' isn't referenced - lib\presentation\calendar_screen\calendar_screen.dart:152:16 - unused_element
+warning - Dead code - lib\presentation\task_management_screen\task_management_screen.dart:257:54 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\presentation\task_management_screen\task_management_screen.dart:257:57 - dead_null_aware_expression
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:3:8 - unnecessary_import
+warning - Dead code - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:389:53 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\presentation\task_management_screen\widgets\goal_list_widget.dart:389:56 - dead_null_aware_expression
+
