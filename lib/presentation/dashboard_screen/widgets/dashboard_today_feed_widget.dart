@@ -1,14 +1,22 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+
 import '../../../theme/app_theme.dart';
 import '../../../widgets/status_badge_widget.dart';
+import '../../../data/models/database_helper.dart';
 import '../../../data/models/goal_model.dart';
+import '../../../services/notification_service.dart';
 
-class DashboardTodayFeedWidget extends StatelessWidget {
+class DashboardTodayFeedWidget extends StatefulWidget {
   final List<Goal> goals;
 
   const DashboardTodayFeedWidget({super.key, required this.goals});
 
+  @override
+  State<DashboardTodayFeedWidget> createState() => _DashboardTodayFeedWidgetState();
+}
+
+class _DashboardTodayFeedWidgetState extends State<DashboardTodayFeedWidget> {
   GoalStatus _statusFromEnum(String s) {
     switch (s) {
       case 'completed':
@@ -58,9 +66,25 @@ class DashboardTodayFeedWidget extends StatelessWidget {
                     color: AppTheme.onSurface,
                   ),
                 ),
+                IconButton(
+                  icon: const Icon(Icons.notifications_active_outlined, color: AppTheme.primary),
+                  tooltip: 'Test Notification (5s)',
+                  onPressed: () async {
+                    final ns = NotificationService();
+                    await ns.scheduleGoalAlarm(
+                      id: 9999,
+                      title: 'Test Notification Works!',
+                      body: 'If you see this, notifications are working properly.',
+                      scheduledTime: DateTime.now().add(const Duration(seconds: 5)),
+                    );
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(content: Text('Test notification scheduled in 5 seconds')),
+                    );
+                  },
+                ),
                 const Spacer(),
                 Text(
-                  '${goals.where((g) => g.status == 'completed').length}/${goals.length}',
+                  '${widget.goals.where((g) => g.status == 'completed').length}/${widget.goals.length}',
                   style: GoogleFonts.plusJakartaSans(
                     fontSize: 13,
                     fontWeight: FontWeight.w700,
@@ -71,7 +95,7 @@ class DashboardTodayFeedWidget extends StatelessWidget {
               ],
             ),
           ),
-          ...goals.isEmpty
+          ...widget.goals.isEmpty
               ? [
                   Padding(
                     padding: const EdgeInsets.symmetric(vertical: 32),
@@ -96,7 +120,7 @@ class DashboardTodayFeedWidget extends StatelessWidget {
                     ),
                   )
                 ]
-              : goals.map(
+              : widget.goals.map(
                   (goal) => _GoalFeedItem(
                     goal: goal,
                     statusEnum: _statusFromEnum(goal.status),
